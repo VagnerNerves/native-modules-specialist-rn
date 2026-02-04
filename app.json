@@ -2,6 +2,13 @@
   "expo": {
     "name": "native-modules-specialist-rn",
     "slug": "native-modules-specialist-rn",
-    "version": "1.0.0"
+    "version": "1.0.0",
+    "newArchEnabled": false,
+    "android": {
+      "package": "com.vagnernerves.nativemodulesspecialistrn"
+    },
+    "ios": {
+      "bundleIdentifier": "com.vagnernerves.nativemodulesspecialistrn"
+    }
   }
 }
