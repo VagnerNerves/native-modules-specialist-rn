@@ -1,4 +1,4 @@
-package com.nativemodulesspecialistrn
+package com.vagnernerves.nativemodulesspecialistrn
 
 import android.app.Application
 import android.content.res.Configuration

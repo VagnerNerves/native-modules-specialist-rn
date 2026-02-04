@@ -1,4 +1,4 @@
-package com.nativemodulesspecialistrn
+package com.vagnernerves.nativemodulesspecialistrn
 
 import android.os.Build
 import android.os.Bundle

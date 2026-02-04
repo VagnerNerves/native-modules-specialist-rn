@@ -31,7 +31,7 @@ extensions.configure(com.facebook.react.ReactSettingsExtension) { ex ->
 }
 expoAutolinking.useExpoModules()
 
-rootProject.name = 'nativemodulesspecialistrn'
+rootProject.name = 'native-modules-specialist-rn'
 
 expoAutolinking.useExpoVersionCatalog()
 
