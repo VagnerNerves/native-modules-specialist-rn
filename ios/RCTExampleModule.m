@@ -8,5 +8,6 @@
 #import "React/RCTBridgeModule.h"
 
 @interface RCT_EXTERN_MODULE(RCTExampleModule, NSObject)
-  RCT_EXTERN_METHOD(printMessage)
+RCT_EXTERN_METHOD(printMessage: (NSString *) title: (CGFloat *) value)
 @end
+  
