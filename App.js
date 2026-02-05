@@ -11,7 +11,7 @@ export default function App() {
       <Text>Native module app!</Text>
       <Button
         title="Click me for printMessage"
-        onPress={() => ExampleModule.printMessage()}
+        onPress={() => ExampleModule.printMessage("Vagner", 17)}
       />
     </View>
   );
